@@ -5,7 +5,6 @@ import path from 'path'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [vue()],
-  base: '/Workflow-Dashboard/',
   resolve: {
     alias: {
       '@': path.resolve(__dirname, './src'),
