@@ -1,0 +1,33 @@
+{
+  "name": "workflow-dashboard",
+  "version": "1.0.0",
+  "description": "A production-ready, intermediate-level workflow management dashboard built with **Vue 3**, **JavaScript**, **Vite**, and modern web technologies.",
+  "main": "vite.config.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "vitest",
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.13.2",
+    "pinia": "^3.0.4",
+    "sass": "^1.97.2",
+    "vue": "^3.5.26",
+    "vue-router": "^4.6.4"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.4",
+    "@vue/test-utils": "^2.4.6",
+    "happy-dom": "^20.1.0",
+    "vite": "^6.4.1",
+    "vitest": "^4.0.16"
+  },
+  "type": "module"
+}
